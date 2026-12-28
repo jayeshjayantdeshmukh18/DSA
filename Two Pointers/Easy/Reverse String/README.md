@@ -7,8 +7,12 @@
 | **Language** | cpp |
 | **Solved On** | December 29, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/reverse-string/) |
-| **Runtime** | 1 ms |
-| **Memory** | 27.2 MB |
+| **Runtime** | 0 ms |
+| **Memory** | 27.3 MB |
+
+## Approach
+
+using STL
 
 ## Problem Description
 
