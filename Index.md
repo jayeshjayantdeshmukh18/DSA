@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 - [Perfect Number](./LeetCode/Easy/Perfect%20Number) - *Easy*
 - [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) - *Easy*
 - [Reverse Integer](./LeetCode/Medium/Reverse%20Integer) - *Medium*
+
+## Two Pointers
+- [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
