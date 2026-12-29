@@ -11,3 +11,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
+
+## Uncategorized
+- [Fibonacci Number](./LeetCode/Easy/Fibonacci%20Number) - *Easy*
